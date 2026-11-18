@@ -1,5 +1,6 @@
 {
   "name": "dynkin-diagrams",
+  "version": "1.0.0",
   "description": "Dynkin, Coxeter, and Satake diagrams for Lie algebras.",
   "ctanUrl": "https://ctan.org/pkg/dynkin-diagrams",
   "tags": [

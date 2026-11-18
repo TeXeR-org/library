@@ -1,5 +1,6 @@
 {
   "name": "chemfig",
+  "version": "1.0.0",
   "description": "Draw chemical structural formulas and reaction schemes. Supports bonds, rings, and mechanisms.",
   "ctanUrl": "https://ctan.org/pkg/chemfig",
   "tags": [

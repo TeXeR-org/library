@@ -1,5 +1,6 @@
 {
   "name": "tikz-cd",
+  "version": "1.0.0",
   "description": "Create commutative diagrams with TikZ. Essential for category theory, algebra, and topology.",
   "ctanUrl": "https://ctan.org/pkg/tikz-cd",
   "tags": [

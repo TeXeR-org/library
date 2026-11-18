@@ -1,5 +1,6 @@
 {
   "name": "automata",
+  "version": "1.0.0",
   "description": "Draw finite automata, state machines, and Petri nets. Standard TikZ library for CS theory.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

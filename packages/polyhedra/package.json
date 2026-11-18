@@ -1,5 +1,6 @@
 {
   "name": "polyhedra",
+  "version": "1.0.0",
   "description": "Draw polyhedral solids: cubes, dodecahedra, etc.",
   "ctanUrl": "https://ctan.org/pkg/polyhedra",
   "tags": [

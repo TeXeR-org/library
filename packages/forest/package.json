@@ -1,5 +1,6 @@
 {
   "name": "forest",
+  "version": "1.0.0",
   "description": "Draw linguistic syntax trees and general tree diagrams with automatic layout.",
   "ctanUrl": "https://ctan.org/pkg/forest",
   "tags": [

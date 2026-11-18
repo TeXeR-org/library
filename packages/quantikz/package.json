@@ -1,5 +1,6 @@
 {
   "name": "quantikz",
+  "version": "1.0.0",
   "description": "Draw quantum circuit diagrams. Used in quantum computing and quantum information theory.",
   "ctanUrl": "https://ctan.org/pkg/quantikz",
   "tags": [

@@ -1,5 +1,6 @@
 {
   "name": "Graphs and networks",
+  "version": "1.0.0",
   "description": "Graphs drawn with nodes and edges: directed, weighted, bipartite, colored, and a highlighted shortest path.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

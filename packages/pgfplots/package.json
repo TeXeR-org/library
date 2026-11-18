@@ -1,5 +1,6 @@
 {
   "name": "pgfplots",
+  "version": "1.0.0",
   "description": "Create high-quality plots and charts. Supports 2D/3D plots, bar charts, histograms, and more.",
   "ctanUrl": "https://ctan.org/pkg/pgfplots",
   "tags": [

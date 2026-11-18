@@ -1,5 +1,6 @@
 {
   "name": "chronology",
+  "version": "1.0.0",
   "description": "Horizontal timelines with per-day granularity.",
   "ctanUrl": "https://ctan.org/pkg/chronology",
   "tags": [

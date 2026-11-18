@@ -1,5 +1,6 @@
 {
   "name": "circuitikz",
+  "version": "1.0.0",
   "description": "Draw electrical and electronic circuits. Supports resistors, capacitors, transistors, op-amps, and more.",
   "ctanUrl": "https://ctan.org/pkg/circuitikz",
   "tags": [

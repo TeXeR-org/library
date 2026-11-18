@@ -1,5 +1,6 @@
 {
   "name": "zx-calculus",
+  "version": "1.0.0",
   "description": "ZX-calculus diagrams for quantum computing. Spiders, wires, and quantum circuit notation.",
   "ctanUrl": "https://ctan.org/pkg/zx-calculus",
   "tags": [

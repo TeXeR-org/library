@@ -1,5 +1,6 @@
 {
   "name": "Systems and architecture",
+  "version": "1.0.0",
   "description": "Network topologies, memory layouts, call stacks, and processor pipelines.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

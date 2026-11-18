@@ -1,5 +1,6 @@
 {
   "name": "tikz-nfold",
+  "version": "1.0.0",
   "description": "Lines made of n parallel strokes, as used for higher arrows in category theory, with matching arrow tips.",
   "ctanUrl": "https://ctan.org/pkg/tikz-nfold",
   "tags": [

@@ -1,5 +1,6 @@
 {
   "name": "pgfgantt",
+  "version": "1.0.0",
   "description": "Gantt charts: task bars, groups, milestones, links between tasks, and a line for today.",
   "ctanUrl": "https://ctan.org/pkg/pgfgantt",
   "tags": [

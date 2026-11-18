@@ -1,5 +1,6 @@
 {
   "name": "Neural networks",
+  "version": "1.0.0",
   "description": "Machine learning architectures in plain TikZ: dense layers, convolutional pipelines, attention, and transformers.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

@@ -1,5 +1,6 @@
 {
   "name": "Geometry",
+  "version": "1.0.0",
   "description": "Euclidean figures with TikZ's angles and quotes libraries: triangles, circles, vectors, and proofs.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

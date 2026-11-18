@@ -1,5 +1,6 @@
 {
   "name": "Venn and Euler diagrams",
+  "version": "1.0.0",
   "description": "Set diagrams in plain TikZ, so any region can be shaded, labeled, or counted.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

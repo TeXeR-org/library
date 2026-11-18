@@ -1,5 +1,6 @@
 {
   "name": "tikzorbital",
+  "version": "1.0.0",
   "description": "Atomic and molecular orbitals using TikZ.",
   "ctanUrl": "https://ctan.org/pkg/tikzorbital",
   "tags": [

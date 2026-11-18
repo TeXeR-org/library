@@ -1,5 +1,6 @@
 {
   "name": "Trees",
+  "version": "1.0.0",
   "description": "Trees drawn with TikZ's own child syntax: probability trees, search trees, and heaps.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

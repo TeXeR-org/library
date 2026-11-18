@@ -1,5 +1,6 @@
 {
   "name": "Block diagrams",
+  "version": "1.0.0",
   "description": "Signal-flow and control-system block diagrams: summing junctions, feedback paths, and labeled signals.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

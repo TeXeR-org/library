@@ -1,5 +1,6 @@
 {
   "name": "Flowcharts",
+  "version": "1.0.0",
   "description": "Process and decision flowcharts in plain TikZ, with the shapes, positioning, and arrows.meta libraries.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

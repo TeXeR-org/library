@@ -1,5 +1,6 @@
 {
   "name": "Timelines",
+  "version": "1.0.0",
   "description": "Timelines in plain TikZ, horizontal or vertical, with milestones and labeled periods.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

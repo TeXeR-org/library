@@ -1,5 +1,6 @@
 {
   "name": "Fusion diagrams",
+  "version": "1.0.0",
   "description": "Anyon fusion and splitting, fusion trees, and the F and R moves of a fusion category, drawn in plain TikZ with the equations as LaTeX.",
   "ctanUrl": "https://ctan.org/pkg/pgf",
   "tags": [

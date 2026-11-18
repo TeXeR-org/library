@@ -1,5 +1,6 @@
 {
   "name": "neuralnetwork",
+  "version": "1.0.0",
   "description": "Neural network diagrams: layers, nodes, connections.",
   "ctanUrl": "https://ctan.org/pkg/neuralnetwork",
   "tags": [
